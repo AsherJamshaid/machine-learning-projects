@@ -4,6 +4,8 @@ This is a basic project I made for learning purposes.
 
 I used the California Housing dataset to predict the typical house price in a district from its income, housing, population, and location data. The notebook covers looking at the data, preparing it, training a model, and comparing its predictions with the actual values.
 
+Dataset: California Housing, from scikit-learn's built-in datasets.
+
 ## The data
 
 The dataset has 20,640 California districts, eight input features, and one target: median house value. The target is recorded in units of $100,000, so a value of 4.5 represents about $450,000. These are district-level figures, not prices for individual houses.
