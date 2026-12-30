@@ -2,7 +2,7 @@
 
 This is a basic project I made for learning purposes.
 
-I used the California Housing dataset to predict the median house value in a district from its income, housing, population, and location data. The notebook covers looking at the data, preparing it, training a model, and comparing its predictions with the actual values.
+I used the California Housing dataset to predict the typical house price in a district from its income, housing, population, and location data. The notebook covers looking at the data, preparing it, training a model, and comparing its predictions with the actual values.
 
 ## The data
 
